@@ -23,3 +23,5 @@ for i in enumerate(data, start=1):
         acc += int(addition)
     else:
         acc = int(minuend) - acc
+
+print(acc)
